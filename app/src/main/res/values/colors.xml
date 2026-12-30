@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accent Colors -->
+    <color name="pantry_green">#FF4CAF50</color>
+    <color name="pantry_orange">#FFFF9800</color>
+    <color name="pantry_dark">#FF121212</color>
+    <color name="pantry_surface">#FF1E1E1E</color>
+    <!-- Launcher colors -->
+    <color name="ic_launcher_background">#4CAF50</color>
+    <color name="ic_launcher_foreground">#FFFFFF</color>
+    <color name="ic_launcher">#4CAF50</color>
+</resources>

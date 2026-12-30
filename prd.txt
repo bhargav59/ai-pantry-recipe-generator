@@ -1,0 +1,45 @@
+Overview
+User scans their fridge/pantry items (or types them) and gets recipes that use only those ingredients. Uses a local AI model.
+
+5.2 Objectives
+Reduce food waste.
+
+Daily active users > 20% of installs.
+
+Monetize via ads (banner + rewarded video for “special recipes”) and a Pro tier ($2.99/month).
+
+5.3 User Stories
+As a user, I want to input ingredients I have (manual or photo text extraction).
+
+As a user, I want to see recipes ranked by how many of my ingredients they use.
+
+As a user, I want to watch a rewarded video to see a “chef’s special” recipe.
+
+5.4 Functional Requirements
+Ingredient database (offline: 500 common items, extendable online).
+
+Recipe matcher: score = used_ingredients / total_recipe_ingredients.
+
+OCR input (Google ML Kit Text Recognition) – optional.
+
+Favourite recipes saved locally.
+
+Pro features: unlimited scans, no ads, export shopping list for missing ingredients.
+
+5.5 Non‑Functional Requirements
+Recipe database initially embedded as JSON (500 recipes), can be updated via Firebase Remote Config.
+
+Matching algorithm runs in < 200 ms.
+
+5.6 Tech Stack
+Kotlin + Jetpack Compose
+
+ML Kit Text Recognition
+
+Room for saved ingredients and favourites
+
+5.7 Monetization
+Free: ads + max 5 ingredient entries per scan.
+
+Pro: $2.99/month or $19.99/year.
+

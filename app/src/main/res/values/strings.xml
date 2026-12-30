@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">PantryPal</string>
+    <string name="app_tagline">Cook with what you have</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_favourites">Favourites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">What\'s in your pantry?</string>
+    <string name="home_subtitle">Add ingredients and discover recipes</string>
+    <string name="home_input_hint">Type an ingredient…</string>
+    <string name="home_find_recipes">Find Recipes</string>
+    <string name="home_scan_items">Scan Items</string>
+    <string name="home_clear_all">Clear All</string>
+    <string name="home_no_ingredients">Add some ingredients to get started!</string>
+    <string name="home_free_limit">Free: %1$d / 5 ingredients per scan</string>
+
+    <!-- Results Screen -->
+    <string name="results_title">Recipe Matches</string>
+    <string name="results_empty">No recipes found with your ingredients. Try adding more!</string>
+    <string name="results_match">%1$d%% match</string>
+    <string name="results_uses_n_ingredients">Uses %1$d of your ingredients</string>
+    <string name="results_chef_special">🌟 Chef\'s Special</string>
+    <string name="results_watch_ad">Watch ad to unlock</string>
+
+    <!-- Recipe Detail -->
+    <string name="detail_ingredients">Ingredients</string>
+    <string name="detail_instructions">Instructions</string>
+    <string name="detail_save">Save to Favourites</string>
+    <string name="detail_remove">Remove from Favourites</string>
+    <string name="detail_you_have">You have this</string>
+    <string name="detail_you_need">You need this</string>
+    <string name="detail_export_shopping">Export Shopping List</string>
+    <string name="detail_missing_ingredients">Missing Ingredients</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_title">Scan Your Pantry</string>
+    <string name="scan_instruction">Point camera at your ingredients</string>
+    <string name="scan_capture">Capture</string>
+    <string name="scan_detected">Detected Ingredients</string>
+    <string name="scan_add_selected">Add Selected</string>
+    <string name="scan_no_text">No text detected. Try again with better lighting.</string>
+    <string name="scan_permission_required">Camera permission is required to scan ingredients</string>
+    <string name="scan_grant_permission">Grant Permission</string>
+
+    <!-- Favourites Screen -->
+    <string name="favourites_title">My Favourites</string>
+    <string name="favourites_empty">No saved recipes yet.\nFind recipes and tap the heart to save them!</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_pro">Upgrade to Pro</string>
+    <string name="settings_pro_desc">Unlimited scans • No ads • Shopping lists</string>
+    <string name="settings_monthly">Monthly – $2.99/mo</string>
+    <string name="settings_yearly">Yearly – $19.99/yr (save 44%%)</string>
+    <string name="settings_restore">Restore Purchases</string>
+    <string name="settings_about">About PantryPal</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_pro_active">✅ Pro Active</string>
+
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="loading">Loading…</string>
+    <string name="minutes_abbrev">%1$d min</string>
+    <string name="servings">%1$d servings</string>
+</resources>

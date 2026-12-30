@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Tomato Pasta",
+    "category": "Main",
+    "cuisine": "Italian",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 2,
+    "difficulty": "Easy",
+    "ingredients": [
+      { "name": "Pasta", "quantity": "200", "unit": "g" },
+      { "name": "Tomato", "quantity": "4", "unit": "medium" },
+      { "name": "Garlic", "quantity": "2", "unit": "cloves" },
+      { "name": "Olive Oil", "quantity": "2", "unit": "tbsp" },
+      { "name": "Salt", "quantity": "1", "unit": "tsp" }
+    ],
+    "instructions": [
+      "Boil water in a large pot and cook pasta according to package instructions.",
+      "Chop tomatoes and mince garlic.",
+      "Heat olive oil in a pan, add garlic and sauté for 1 minute.",
+      "Add chopped tomatoes and salt, cook for 10 minutes until soft.",
+      "Drain pasta and toss with the tomato sauce."
+    ],
+    "imageUrl": "",
+    "tags": ["vegetarian", "quick"],
+    "isChefSpecial": false
+  },
+  {
+    "id": 2,
+    "name": "Garlic Butter Chicken",
+    "category": "Main",
+    "cuisine": "American",
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 2,
+    "difficulty": "Medium",
+    "ingredients": [
+      { "name": "Chicken Breast", "quantity": "2", "unit": "pieces" },
+      { "name": "Butter", "quantity": "3", "unit": "tbsp" },
+      { "name": "Garlic", "quantity": "4", "unit": "cloves" },
+      { "name": "Salt", "quantity": "1", "unit": "tsp" },
+      { "name": "Pepper", "quantity": "1/2", "unit": "tsp" }
+    ],
+    "instructions": [
+      "Season chicken breasts with salt and pepper.",
+      "Mince the garlic.",
+      "Melt 1 tbsp butter in a skillet over medium-high heat. Cook chicken for 5-7 minutes per side until cooked through. Remove and set aside.",
+      "In the same skillet, melt remaining 2 tbsp butter. Add minced garlic and cook for 1 minute until fragrant.",
+      "Return chicken to the skillet and spoon garlic butter over it."
+    ],
+    "imageUrl": "",
+    "tags": ["keto", "high-protein"],
+    "isChefSpecial": true
+  },
+  {
+    "id": 3,
+    "name": "Simple Scrambled Eggs",
+    "category": "Breakfast",
+    "cuisine": "Global",
+    "prepTime": 2,
+    "cookTime": 3,
+    "servings": 1,
+    "difficulty": "Easy",
+    "ingredients": [
+      { "name": "Eggs", "quantity": "3", "unit": "large" },
+      { "name": "Butter", "quantity": "1", "unit": "tbsp" },
+      { "name": "Salt", "quantity": "1/4", "unit": "tsp" },
+      { "name": "Milk", "quantity": "1", "unit": "tbsp" }
+    ],
+    "instructions": [
+      "Crack eggs into a bowl, add milk and salt, and whisk until blended.",
+      "Melt butter in a non-stick skillet over medium-low heat.",
+      "Pour in the eggs. Let them sit for a few seconds until the edges start to set.",
+      "Gently stir the eggs, pulling them across the pan, until softly scrambled.",
+      "Remove from heat while slightly runny; they will finish cooking in the pan."
+    ],
+    "imageUrl": "",
+    "tags": ["vegetarian", "breakfast", "quick"],
+    "isChefSpecial": false
+  }
+]
